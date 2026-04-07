@@ -3,7 +3,7 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 
 // Pages
-import Home from './pages/Home'
+// import Home from './pages/Home'
 import Courses from './pages/Courses'
 import CourseDetails from './pages/CourseDetails'
 
